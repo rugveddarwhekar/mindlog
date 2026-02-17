@@ -1,8 +1,6 @@
 # MindLog
 
-# MindLog
-
-MindLog is a minimalist, dark-themed app designed for **Interstitial Journaling**. It helps you capture thoughts, tasks, and breaks in real-time, allowing you to "reset" your brain between activities.
+MindLog is a minimalist, cross-platform app designed for **Interstitial Journaling**. It helps you capture thoughts, tasks, and breaks in real-time, allowing you to "reset" your brain between activities.
 
 ## What is Interstitial Journaling?
 
